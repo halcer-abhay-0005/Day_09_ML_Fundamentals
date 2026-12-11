@@ -1,0 +1,374 @@
+ticket_id,kind,category,pred,confidence,text
+1858,mislabeled,billing,shipping,0.870440432009334,hello team the delivery is a week late
+1137,mislabeled,billing,shipping,0.8554434784293365,hey there the delivery is a week late this is frustrating
+2013,mislabeled,technical,billing,0.851410558950461,hey there the payment went through but shows unpaid
+1456,mislabeled,shipping,technical,0.846611388096666,urgent i get an error on the checkout page
+2426,mislabeled,billing,technical,0.8128780452433702,hello team search returns no results thanks
+1457,mislabeled,account,technical,0.8123316506809201,hi the app crashes when i open it this is frustrating
+1217,mislabeled,account,billing,0.8076611151930937,the discount code was not applied to my order this is frusrtating
+1924,mislabeled,shipping,technical,0.8067749230527681,hello team the app crashes when i open it plaese help
+966,mislabeled,shipping,account,0.8003052973083179,hey there please add a teammate to our workspace asap please
+1162,mislabeled,technical,billing,0.7982183054884786,good morning the discount code was not applied to my order kind regrads
+789,mislabeled,account,billing,0.797247805439657,urgent i cannot find the receipt in my email thanks
+839,mislabeled,account,technical,0.7960121098777305,hey there the export button does ntohing this is frustrating
+820,mislabeled,technical,billing,0.7675713790969877,hello team i cannot find the receipt in my eamil kind regards
+2324,two_topics,shipping,billing,0.7643313709504489,please update the crad on file and now the delievry is a week late thanks
+823,mislabeled,account,technical,0.762733451828085,hello team search returns no results
+1660,two_topics,technical,shipping,0.7506332138567294,hi my package has not arrived since search returns no results asap please
+2289,two_topics,technical,shipping,0.7483396010148021,hi my package has not arrived but first search returns no results this is frustrating
+459,two_topics,billing,shipping,0.7410574805272695,urgent i need to change the delivery address and also i cannot find the reecipt in my email please help
+2262,two_topics,account,shipping,0.7355029826073542,hi please change the email on my profile even though earlier an item was missing from the box please help
+1786,two_topics,account,shipping,0.7199997934212623,good morning pelase change the email on my profile and also the courier left it at the wrong address asap please
+2309,two_topics,billing,technical,0.7194110125880119,hey there the export button does nothing and also i was cahrged twice please help
+2243,mislabeled,shipping,billing,0.7179017741856751,hi my subscription renewed without noitce this is frustrating
+433,mislabeled,shipping,technical,0.7140162139601461,hello team i get an error on the checkout page asap please
+2412,two_topics,billing,shipping,0.7108127040794973,good mornnig i want a refnud for last month even though earlier an item was missing from the box kind regards
+871,vague,technical,shipping,0.7089426500882229,urgent it is still not working please help
+2261,two_topics,billing,technical,0.7081439256748495,good morning i was charged tiwce since the site times out on login asap please
+1369,mislabeled,billing,technical,0.7078664783006983,good morning i get an error on the checkout page this is frustrating
+1187,two_topics,technical,account,0.7074301970945501,i did not receive the verification code and also search returns no results kind regards
+587,mislabeled,billing,technical,0.7030574512709116,hi the site times out on login thanks
+2096,two_topics,shipping,account,0.6991749703775634,good morning the delivery is a week ltae even though earlier i want to delete my account thanks
+2276,two_topics,technical,shipping,0.6990780395461014,good morning the tracking number does not update even though earlier the app crashes when i open it this is frustrating
+2424,two_topics,billing,shipping,0.6939377325085737,the tracking number does not update and aslo i cannot find the receipt in my email this is frustrating
+1154,mislabeled,shipping,technical,0.6795017404806545,hi search returns no results asap please
+2344,two_topics,billing,shipping,0.6773908151137068,hello team my package has not arrived and also i cannot find the receipt in my email please help
+2338,two_topics,shipping,technical,0.6761953179755931,the delivery is a week late since the page keeps loading forever asap please
+391,two_topics,account,shipping,0.6757423585052837,hi i need to change the delivery address and also i cannot update my username kind regards
+598,vague,billing,shipping,0.6693010968676917,good morning it is still not working this is frustrating
+1027,two_topics,technical,shipping,0.6655483025693113,hi an item was missing from the box and now the export button does nothing thanks
+1057,two_topics,account,technical,0.6557182197299555,sync stopped working after the update but first my loign details are not accepted thanks
+1014,mislabeled,technical,billing,0.649561350328374,hey tehre my subscription renewed without notice this is frustrating
+940,two_topics,shipping,account,0.6423287423854143,the delivery is a week late and now i forgot my password please help
+867,two_topics,technical,billing,0.6403121961465824,good morning notifications are not arirving even though earlier there is an unknown charge on my statement please help
+582,mislabeled,billing,technical,0.6394045889379051,hello team the site times out on lgoin kind regadrs
+683,mislabeled,billing,technical,0.6374736332146811,urgent search returns no results please help
+1421,two_topics,shipping,account,0.626010862444801,hi my package has not arrived and also i want to delete my account kind regards
+1974,two_topics,billing,shipping,0.6254722892918513,hi i want a refund for last month even though earlier the courier left it at the wrong address this is frustrating
+1076,two_topics,technical,shipping,0.6246068776482571,hey there the courier left it at the wrong address since i get an error on the checkout page kind rgeards
+1471,two_topics,shipping,billing,0.6241339545522976,hello team an item was missing from the box even though earlier i cannot find the receipt in my email this is frustrating
+928,vague,billing,shipping,0.6237844588460493,hi it is still not working
+1882,two_topics,technical,shipping,0.6206740545612671,good morning the courier left it at the wrong address and now i get an error on the checkout page kind regards
+1311,two_topics,technical,shipping,0.6106522420054535,hi i get an error on the checkout page and also an item was missing from the box this is frustrating
+1777,two_topics,shipping,account,0.6103217249735968,good morning i did not receive the verification code but first the order still says processing
+485,vague,account,billing,0.6075573218652836,hello team nothing has changed since yesterday this is frusrtating
+2011,mislabeled,account,billing,0.6074803561492216,please update the card on file and now an item was missing from the box asap plesae
+1103,two_topics,technical,shipping,0.6073978470044772,hey there i need to change the delivery adrdess and also the export button does nothing please help
+903,vague,technical,shipping,0.6069046515986127,it is still not working this is frustrating
+1394,two_topics,technical,shipping,0.6062114276143064,urgent saerch returns no results but first an item was missing from the box please help
+2348,two_topics,technical,shipping,0.6059405313309405,urgent my package has not arrived and also i get an error on the checkout page please help
+540,two_topics,technical,account,0.6021616372457889,urgent notifications are not arriving and also i did not receive the verification code asap please
+1195,two_topics,billing,account,0.6010833913545947,good morning i was charged twice and now i did not receive the verification code this is frustrating
+1417,two_topics,billing,technical,0.5993574936682774,good morning the page keeps loading forever and now the payment went throguh but shows unpaid thakns
+1309,two_topics,technical,billing,0.5992454417201384,there is an unknown charge on my statement but first search returns no results thanks
+397,vague,billing,shipping,0.5989846913210041,urgent it is still not working
+899,two_topics,billing,shipping,0.598686240413176,hey there i want a refund for last month since i need to change the delivery address this is frustrating
+2329,two_topics,billing,shipping,0.5968702970473032,hey tehre my subscription renewed without notice and now i need to change the delivery address knid regards
+2077,two_topics,billing,shipping,0.5940653334583617,urgent the tracking number does not update and now my subscription renewed without notice
+1859,two_topics,shipping,technical,0.5933646024813501,sync stopped working after the update since my package has not arrived asap please
+2418,two_topics,technical,shipping,0.593191779837275,hey there search returns no results and now i need to change the delivery address this is frustrating
+604,two_topics,shipping,account,0.5922149179510036,urgent someone else logged into my account and also i was snet the wrong size tihs is frustrating
+1048,two_topics,technical,billing,0.5898268476742594,hello team there is an unknown charge on my statement even though earlier the site times out on login asap please
+469,mislabeled,technical,shipping,0.58979766704495,urgent my order arrived damaged thanks
+2184,two_topics,account,shipping,0.5819929667423274,urgent please add a teammate to our workspace since the courier left it at the wrong address kind regards
+679,two_topics,technical,account,0.58197845375098,hi search returns no results and now someone else logged into my account please help
+1094,two_topics,technical,billing,0.5807522359290014,urgent search returns no results and now please update the card on file tihs is furstrating
+440,two_topics,technical,shipping,0.5805166282820532,i get an error on the checkout page since the delivery is a week late kind regards
+406,mislabeled,technical,shipping,0.5803616002837366,urgent the disconut code was not applied to my order since the delivery is a week late aasp please
+1752,two_topics,technical,billing,0.57964512642497,urgent notifications are not arriving even though earleir please update the card on file thanks
+403,two_topics,technical,shipping,0.5785392969520636,hi the export btuton deos nothing but first the delivery is a week ltae
+352,two_topics,technical,shipping,0.5778897048430764,urgent my order arrived damaged since the app crsahes when i oepn it kind regards
+1431,two_topics,account,shipping,0.5761317865987617,good morning plaese change the email on my profile and now the order still says processing please help
+924,two_topics,shipping,account,0.5748282383243841,hi i need to change the delivery address but first i forgot my password thanks
+600,mislabeled,shipping,billing,0.5747108712001888,urgent i want a refnud for last month kind regards
+1314,two_topics,technical,billing,0.5697603438144755,hi search returns no results even though earlier i cannot find the receipt in my email this is frustrating
+1522,two_topics,technical,billing,0.568071519307949,good morning the page kepes loading forever since the discount code was not applied to my order please hlep
+2365,two_topics,shipping,billing,0.5673321301586011,hello team my invoice amount is wrong since an item was missing from the box
+2132,two_topics,billing,technical,0.5667222640432118,the payment wnet through but shows unpaid but first search returns no results this is frustrating
+1397,mislabeled,shipping,technical,0.5666338897247409,hi search returns no results please help
+1500,two_topics,billing,technical,0.5661606593827676,hlelo team my invoice amount is wrong even though earlier the app crashes when i open it this is frustrating
+2156,two_topics,technical,shipping,0.5615489414492548,hi the page keeps loading forever and also the courier left it at the wrong address kind regards
+2004,two_topics,shipping,technical,0.5603663811968965,good morning my order arrived damaged even though earlier notifications are not arriving thanks
+1036,vague,shipping,account,0.5603266432072695,hey there please check my account and get back to me please help
+1486,two_topics,technical,account,0.5603223867167152,hey there the site times out on login even though earlier i did not receive the verification code
+2092,two_topics,shipping,account,0.5601322865124293,hello team i want to delete my account and now the delivery is a week late kind regards
+529,mislabeled,technical,billing,0.5591822031318912,hello team i was charged twice kind regards
+2273,vague,billing,technical,0.5582825209015473,this keeps happening
+1625,two_topics,billing,account,0.5565346904990449,hi i cnanot find the rceeipt in my email and now i cannot update my username please help
+1832,two_topics,billing,shipping,0.5561633543194384,hello taem i cannot find the receipt in my email and now the tracking number does not update kind regards
+1368,two_topics,billing,shipping,0.5561484087363768,the courier left it at the wrong address sicne i want a refund for last month thanks
+1083,two_topics,technical,account,0.5561268050685108,good morning i did not receive the verification code eevn though earlier the app crashes when i open it please help
+922,two_topics,technical,account,0.5544276593050125,urgent someone else logged into my account but first the page keeps loading forever thanks
+412,two_topics,technical,shipping,0.5540849463603972,i get an error on the checkout page and also the delivery is a week late please help
+387,two_topics,technical,billing,0.5540379894134045,hey there notifications are not arrivnig since there is an unknown charge on my statement this is frustrating
+1016,vague,account,shipping,0.5524571988831929,urgent it is still not worknig asap please
+1108,two_topics,billing,technical,0.5517646462428276,good morning the page keeps loading forever even though earlier the payment went through but shows unpaid this is frustrating
+1269,two_topics,billing,account,0.5503542664394051,please add a teammate to our workspace and also my invoice amount is wrong please help
+2411,vague,account,technical,0.5490493345402735,hi this keeps happening thanks
+870,two_topics,billing,account,0.5474108414009794,my login details are not accepted even thuogh earlier the payment went through but shows unpaid kind regards
+1055,two_topics,technical,billing,0.547181005213435,my subscription renewed without notice and also sync stopped working after the update thanks
+2091,two_topics,technical,account,0.5455557802871152,the site times out on login since i want to delete my account kind regards
+2185,two_topics,shipping,account,0.5446510479985682,hey there my package has not arrived even though earlier i want to delete my account please help
+2017,mislabeled,shipping,technical,0.5444878442153346,good morning i want to delete my account since sync stopped working after the update asap please
+1212,two_topics,account,billing,0.5426736332076328,hi there is an unknown charge on my statement since please change the email on my profile
+1854,mislabeled,technical,billing,0.5422337700657459,hello team my account is locked but first the payment went through but shows unpaid this is frustrating
+1637,two_topics,technical,billing,0.5417855174147248,urgent there is an unknown charge on my statement since the export button deos nothing kind regards
+655,two_topics,account,shipping,0.5413988091938947,hello team the delivery is a week late but first my account is locked please help
+630,two_topics,billing,shipping,0.5404974675849339,hey there my package has not arrived and also i cannot find the receipt in my email asap please
+1049,two_topics,technical,billing,0.5389796000733313,there is an unknown charge on my statement and also the page keeps loading forever asap please
+897,two_topics,account,technical,0.5378531599395672,urgent the app crahses when i open it but first my acconut is locked kind regards
+1710,two_topics,account,technical,0.5364214776029609,hello team i did not receive the verification cdoe and now notifications are not arriving thanks
+1391,two_topics,shipping,billing,0.5361081916151712,urgent the payment went through but shows unpaid sicne my package has not arirved asap please
+970,two_topics,technical,account,0.5359925527677256,urgent please add a teammate to our wokrspace and also the export button does nothing thanks
+585,vague,billing,account,0.5359618429027271,urgent can someone look at my order kind reagrds
+1334,two_topics,billing,account,0.5357114383847241,hi my account is locked and also i was charged twice thanks
+2150,two_topics,technical,account,0.533755944396318,good morning notifications are not arriving but first i want to delete my account please help
+1481,two_topics,technical,account,0.5333957981849424,hello team i want to delete my account but first the export button does nothing this is frustrating
+1676,two_topics,technical,shipping,0.5326059493387546,hi the site times out on login and now the courier left it at the wrong address please help
+846,two_topics,technical,account,0.5324996587989698,hello taem i cannot update my username but first the site times out on login this is frustrating
+1953,two_topics,technical,billing,0.5318163456177613,hello team search returns no results and now i want a refund for last month
+2193,vague,account,technical,0.5284429350695512,hello team this keeps happening this is frustrating
+785,vague,billing,shipping,0.5283116467201292,hello team it is still not working kind regards
+934,two_topics,technical,account,0.5272611221143721,hey there please add a teammate to our workspace even though earlier the app crashes when i open it asap please
+1373,two_topics,technical,account,0.5270688832278948,good morning notifications are not arriving even though earlier i did not receive the verification code asap please
+2208,vague,billing,technical,0.5267598486730117,hi this keeps happening
+1685,two_topics,technical,shipping,0.5260900174623364,hey there the courier left it at the wrong address and now notifications are not arriving thanks
+1139,two_topics,billing,technical,0.5255591280060187,i get an error on the checkout page since i was charged twice please help
+973,two_topics,account,technical,0.5253926147597279,urgent search returns no results even though earlier i fogrot my password thanks
+1700,two_topics,account,technical,0.5242284166081163,hello team my login details are not accepted even though earleir i get an error on the checkout page kind regards
+855,vague,shipping,billing,0.5240210018388957,hi this keeps happening this is frutsrating
+1134,two_topics,billing,technical,0.5236747926350395,hello team the payment page shows a server error and now i want a refund for lsat month asap please
+2279,two_topics,technical,billing,0.5208915326685594,uregnt search returns no resluts even though earlier my subscription renewed without notice thanks
+806,two_topics,account,billing,0.520476814185268,hey there please add a teammate to our workspace since there is an unknown charge on my statement thakns
+1324,two_topics,technical,shipping,0.5198286796223254,urgent the export button does nothing and also i need to change the delivery address please help
+1331,two_topics,billing,technical,0.5170567002062586,urgent the site times out on login even though earlier my subscription renewed wtihout notice thanks
+1564,two_topics,technical,shipping,0.5166631522506374,hi the page keeps loading forever and now my order arrived damaged thanks
+875,two_topics,billing,account,0.5136898632452135,hello team my login details are not accepted since my invoice amount is wrong kind regards
+2417,two_topics,billing,technical,0.5108811489935867,urgent i get an error on the checkout page even though earlier my inovice amount is wrong
+1937,two_topics,technical,account,0.5102898957702103,hi i want to delete my account but first the site times out on login asap please
+2176,two_topics,account,shipping,0.5085148949844075,good morning my account is locked since the delivery is a week late
+1633,two_topics,billing,technical,0.5080218644510945,urgent i get an error on the checkout page and now the payment went through but shows unpaid kind regards
+1630,two_topics,billing,account,0.5069171723362671,good morning please change the email on my profile since i want a refund for last month thanks
+776,two_topics,shipping,technical,0.5061523792132856,urgent notifications are not arriving since my order arrived damaged asap please
+656,single_topic,account,billing,0.5057292302800913,hey there my account is lokced this is frustrating
+1018,two_topics,technical,billing,0.5054296233120521,hey there i cannot find the receipt in my email and now notifications are not arriving asap please
+1670,two_topics,account,shipping,0.5047648853369643,hi i was sent the wrong szie and now please change the email on my proifle please help
+1807,vague,technical,account,0.5034478746656669,hey there i need help with my last request asap please
+2104,two_topics,technical,account,0.49877712135234636,hello team please add a teammate to our workspace even though earlier notifications are not arriving this is frustrating
+1868,two_topics,technical,billing,0.4987708148902936,i want a refund for last month even though earlier sync stopped working after the update this is frustrating
+1794,two_topics,technical,billing,0.4983042667766574,good morning the payment went through but shows unpaid even thuogh earlier the export button does nothnig this is frustrating
+2330,two_topics,technical,account,0.4972295896845458,hey there the app crashes when i open it and now i forgot my password this is frustrating
+1101,two_topics,billing,technical,0.4959511510422412,urgent the site times out on login and also i was charged twice kind regards
+2009,two_topics,billing,shipping,0.4942207271065835,good morning an item was missing from the box even though earlier the discount code was not applied to my order plesae help
+2021,two_topics,billing,account,0.4935978898623095,hey there i want to delete my account and now my subscription renewed without notice thanks
+861,mislabeled,account,technical,0.49316821923360504,urgent the app crashes wehn i open it and now i was charged twice thanks
+1430,two_topics,billing,technical,0.4925083543389953,hey there i get an error on the checkout page since i cannot find the receipt in my email kind regards
+756,two_topics,technical,billing,0.49184672175741945,my invoice amount is wrong since notifications are not arriving please help
+2097,two_topics,technical,shipping,0.491538389803968,good morning the payment page shows a server error and also an item was missing from the box please help
+1169,two_topics,technical,billing,0.49124835427848473,urgent my subscription renewed without notice since sync stopped working atfer the update kind regards
+962,two_topics,account,shipping,0.4908439286875269,hello team my package has not arrived and now i want to delete my account
+527,two_topics,billing,shipping,0.49038772397800395,hi i was charegd twice since the delivery is a week late kind regadrs
+1616,two_topics,technical,shipping,0.4902878370754337,good morning i need to change the delivery address since the payment page shwos a server error
+2199,two_topics,billing,shipping,0.48687307950116526,hi my package has not arrived and also three is an unknown charge on my statement asap please
+1871,two_topics,technical,shipping,0.4863308380542401,search returns no results but first i was sent the wrong size thanks
+1303,two_topics,account,technical,0.484792804079988,good morning the app crashes when i open it but first please change the email on my profile
+1174,two_topics,shipping,technical,0.48473908932549514,the payment page shows a server error even though earlier i was sent the wrong size thanks
+2315,two_topics,technical,shipping,0.48390461945973656,hi the courier left it at the wrong address but first i get an error on the checkout page aasp please
+2384,vague,technical,billing,0.4837091896616427,urgent nothing has changed since yesterday this is frustrating
+1438,two_topics,technical,billing,0.48309150281684443,the export button does nothing even though earlier my invoice amount is wrong thanks
+648,two_topics,technical,account,0.48237299553011637,hey there notifications are not arriving but first i cannot update my username thanks
+1738,two_topics,billing,shipping,0.4823507674838092,i want a refund for last month and also i need to change the delivery adrdess this is frustrating
+2421,two_topics,technical,shipping,0.48216803408026626,good morning the tracking number does not update even though earlier the payment page shows a sevrer error this is frustrating
+1480,two_topics,billing,account,0.48185703839023314,good morning my account is locked since i want a refund for lsat month
+2143,vague,billing,technical,0.48174683684903946,good morning this keeps happening thanks
+1237,two_topics,billing,shipping,0.4814070409891772,good morning i was charged twice even though earlier i was sent the wrong size this is frustrating
+366,vague,technical,account,0.4799450998569896,hi can someone look at my order
+535,two_topics,billing,technical,0.4796671838207773,hey there the payment went through but shows unpaid and now search returns no results kind regards
+1181,two_topics,shipping,billing,0.4795583754848944,hi i cannot find the receipt in my emial and also i was sent the wrong szie thakns
+967,mislabeled,account,technical,0.47922735182509596,urgent i forgot my password but first sync stopped working after the update please help
+2197,two_topics,technical,shipping,0.47866269201123424,hey there the page keeps loading forever but first i need to change the delivery address thanks
+419,two_topics,technical,shipping,0.4785845775383258,hey there the delivery is a week late and now the app crashes when i open it thanks
+607,mislabeled,technical,billing,0.47836252142866126,good morning i was charged twice thanks
+638,two_topics,shipping,billing,0.4780583903712028,hey there my invoice amount is wrong even though earlier the order still syas processing this is frustrating
+1930,mislabeled,technical,shipping,0.4774714771081668,hi my order arrived damaged since there is an unknown chrage on my statement this is frustrating
+1763,two_topics,technical,account,0.47726746416022686,urgent the page keeps loaidng forever but first please change the email on my profile please help
+345,two_topics,technical,billing,0.4768846410698352,hi the payment went through but shows unpaid and also sync stopped working after the update this is frustrating
+1032,two_topics,billing,account,0.4765184780114732,hello team please add a teammate to our workspace and now my subscription renewed without notice asap please
+1315,two_topics,technical,shipping,0.47646467343176596,hey there the delivery is a week late and also the site times out on loign please help
+1338,vague,account,billing,0.4762006339121267,urgent i need help with my last rqeuest this is frustrating
+707,two_topics,technical,account,0.47469166749788344,hey there someone else logged into my account even though earlier the export button does nothing kind regards
+625,vague,technical,billing,0.473578666882807,i need help with my last request please help
+501,vague,billing,account,0.47290053182572694,can someone look at my order this is frustrating
+1532,two_topics,billing,shipping,0.47270368671121343,please update the card on file even though earlier the tracking number does not update kind regards
+1797,two_topics,shipping,technical,0.47253449596402014,hello team the export button does nothing since the courier left it at the wrong address asap please
+394,two_topics,technical,shipping,0.472345710576284,good morning i was sent the wrong size and also the stie times out on login please help
+1082,two_topics,technical,shipping,0.47149083234565725,hello team sync stopped working after the updtae and now i need to change the delivery address
+1184,vague,technical,account,0.47088259496223916,hello team can someone look at my order asap please
+2122,vague,billing,account,0.4702408539843589,can someone look at my order please help
+1799,vague,billing,account,0.47018341889607346,good morning i need help with my last request please help
+468,mislabeled,technical,billing,0.4701393394543874,my subscription renewed without notice asap please
+2298,two_topics,billing,account,0.4696833958171506,good morning the discount code was not applied to my order and also i want to delete my account kind regards
+1175,vague,technical,account,0.46907406935693174,good morning can someone look at my order asap please
+392,vague,billing,shipping,0.4677900959586013,hello team it is still not working
+2054,two_topics,billing,shipping,0.46737000215169666,hey there the courier left it at the wrong address even though earlier the payment went through but shows unpaid kind regards
+1092,two_topics,billing,account,0.4658971210375682,hello team i cannot update my username but first my subscription renweed without notice this is frustarting
+979,vague,technical,billing,0.46569230805238226,this keeps happening this is frustrating
+2056,vague,billing,technical,0.4649307217983536,hello taem this keeps happening
+1850,two_topics,technical,shipping,0.46428455723767365,urgent the app crashes when i open it since the courier left it at the wrong address please help
+1921,two_topics,technical,billing,0.46402744072809543,hey there i get an error on the checkout page but first there is an unknown charge on my statement
+2240,two_topics,technical,account,0.4638619828009712,hi i forgot my password and now the epxort button does nothing this is frustrating
+1168,two_topics,billing,account,0.46337751241543756,hello team my subscription renewed without notice and also my login details are not accepted thanks
+2007,two_topics,technical,billing,0.463053761432606,hlelo team my subscription renewed without notice even though earlier the payment page shows a server error this is frustrating
+2387,two_topics,billing,shipping,0.46183471173772034,good morning my subscription renewed without notice and also the trcaking number does not update this is frustrating
+2254,two_topics,account,billing,0.461138760495944,i want to delete my acocunt even though earlier i cannot find the receipt in my email
+1407,vague,shipping,account,0.46079298619619785,hello team can someone look at my order please help
+1062,two_topics,technical,account,0.46074188533199895,urgent my account is locked snice the app crashes when i open it aasp please
+1219,vague,technical,billing,0.45972474010969805,hello team this keeps happening kind regadrs
+2357,two_topics,billing,shipping,0.4589835235007541,urgent my package has not arrived and now i want a refund for last month kind regards
+840,vague,technical,billing,0.4589443663568189,hey there this keeps happening this is frustrating
+1211,two_topics,billing,technical,0.4589275994753014,hey there i want a refund for last month since the app crashes when i open it this is frustrating
+1054,two_topics,account,technical,0.45756740524943024,hello team notifications are not arriving since please add a teammate to our worksapce please help
+2124,two_topics,billing,shipping,0.45744124563435656,hello team pelase update the card on file but first the courier left it at the wrong address this is frustrating
+1948,two_topics,technical,account,0.4569608875040447,good morning notifications are not arriving and also someone else logged itno my account kind regards
+2432,two_topics,technical,billing,0.455900987420525,hey there i want a refund for last month and also sync stopped working after the update this is frutsrating
+1381,vague,technical,account,0.4552258602721235,good morning can someone look at my order
+2100,vague,technical,billing,0.4548327433079329,nothing has changed since yetserday thanks
+1194,two_topics,billing,technical,0.45451503610350225,hello team the payment page shows a server error and now please update the card on file please help
+639,two_topics,billing,technical,0.4539621718822591,hi the app crashes when i open it but first my invoice amount is wrong kind regards
+1844,two_topics,billing,account,0.4536809576813236,urgent please udpate the card on file even thuogh earlier please change the email on my profile tahnks
+710,two_topics,billing,shipping,0.45177992889017615,urgent my order arrived damaged since i was charegd twice please help
+1323,vague,technical,billing,0.45121692530959534,this keeps happening thanks
+1436,two_topics,billing,shipping,0.451140721787076,hi i want a refund for lsat month since the tracking number does not update thanks
+1125,two_topics,technical,shipping,0.4509770045625461,uregnt i was sent the wrong size but first sync stopped working after the upadte thanks
+2195,two_topics,billing,technical,0.4493791254588232,hi sync stopped working after the update even though earlier i cannot find the receipt in my email thanks
+985,two_topics,technical,billing,0.4489283307756167,hi the discount code was not applied to my oredr since the app crashes when i open it
+1320,two_topics,technical,billing,0.4483682496709151,good morning the site times out on login and also the disconut code was not applied to my order please help
+746,two_topics,technical,account,0.44816764286946886,urgent notifications are not arriving since i cannot update my username this is frustrating
+790,vague,technical,billing,0.4469093818633248,urgent this keeps happening please help
+1131,two_topics,account,shipping,0.4466399762185873,please add a teammate to our workspace but first the tracking number does not update this is frustrating
+1898,two_topics,technical,account,0.4459587174315765,hey there please change the email on my profile and also search returns no results
+1677,two_topics,technical,account,0.4448741513089408,urgent notifications are not arriving even though earlier i did not receive the verification code kind regards
+1352,vague,technical,shipping,0.44441390441124945,urgent please check my account and get back to me asap please
+1649,mislabeled,shipping,account,0.44425737840856705,please change the email on my profile and also i cannot find the receipt in my email please help
+960,two_topics,technical,billing,0.4436477753404242,hello team the discount code was not applied to my order but first the stie times out on login
+1941,two_topics,technical,billing,0.44299319313425434,hi the export button does nothing and also my invoice amount is wrong please help
+2291,vague,technical,billing,0.44280402932120766,hello taem i need help with my last request thanks
+1515,two_topics,shipping,account,0.4421422675642308,hey there the tracking number does not update but first please add a teammate to our workspace please help
+869,two_topics,technical,shipping,0.4417497301351354,my package has not arrived even though earlier the export button does nohting kind regards
+538,two_topics,technical,account,0.44102531294726494,hello team sync stopped working after the update and now i did not receive the verification code thanks
+1216,two_topics,technical,account,0.441009683869074,hello team i get an error on the checkout pgae eevn though earlier someone else logged into my account asap please
+1610,two_topics,billing,account,0.4406830680902804,hi please add a teammate to our workspace and also my invoice amount is wrong kind regards
+441,mislabeled,account,billing,0.4389183396430296,hey there please check my account and get back to me thanks
+740,vague,billing,account,0.43888262903781994,urgent pelase check my account and get back to me please help
+2130,two_topics,technical,billing,0.43882989545383383,hey there i cannot find the receipt in my email and now the app crashes when i open it tihs is frustrating
+2317,two_topics,account,shipping,0.43823312070790255,hi my login details are not accepted and now the courier left it at the wrong address tihs is frustrating
+1030,two_topics,billing,shipping,0.43737964717864575,good morning my package has not arrived and also my invoice amount is wrong this is frustrating
+1561,vague,account,technical,0.43731799975692415,this kepes happening kind regrads
+1643,vague,account,billing,0.4331789957432992,hello team nothing has changed since yesterday please help
+519,two_topics,account,technical,0.43317674014255964,my login details are not accepted and also the app crashes when i open it kind regards
+1020,mislabeled,account,shipping,0.4312997110039185,good morning i was sent the wrong size asap please
+781,two_topics,technical,account,0.4305878012051582,good morning i did not receive the verification code even though earlier the page keeps loading forever kind regards
+2394,two_topics,technical,billing,0.4289019229968029,i cannot find the receipt in my email and also the app crashes when i open it thanks
+1150,two_topics,technical,billing,0.42706331816434895,good morning the export button deos nothing and also my subscription renewed without notice please help
+1061,vague,billing,account,0.42383058562967596,hey there can someone look at my order thanks
+727,two_topics,shipping,billing,0.4231666990888519,hey there i need to change the delivery address since my subscription renewed without notice please hlep
+999,vague,technical,account,0.42288390204001103,good morning please check my account and get back to me kind regards
+410,two_topics,technical,shipping,0.4219803142065123,ugrent i need to change the delivery address but first the site times out on login kind regards
+1526,two_topics,billing,technical,0.42083241217777284,hello team i want a refund for last month and now the app crashes when i open it kind regards
+595,vague,shipping,billing,0.4205528638655997,hi nothing has changed since yesterday kind regards
+586,two_topics,shipping,account,0.4173143512368232,urgent i want to delete my acocunt even though earlier the tracking number does not update
+917,two_topics,technical,shipping,0.41727153724997973,good morning the export button does nohting snice my package has not arrived aasp please
+356,vague,account,billing,0.4160694952225767,urgent nothing has changed since yesterday
+694,two_topics,technical,billing,0.4146117675341644,hey there notifications are not arriving but first i cannot find the receipt in my emial please hlep
+641,single_topic,account,shipping,0.414364481053868,hello team please add a teammate to our workspace please help
+1603,vague,billing,account,0.41192466173445125,hey there can someone look at my order please help
+1429,two_topics,shipping,account,0.4118859318741256,hey there i forgot my password since the coruier left it at the wrong address thanks
+2167,two_topics,technical,account,0.4113085566266109,good morning sync stopped working after the update since please add a teammate to our workspace this is frustrating
+750,vague,technical,account,0.41122212922970974,hi can someone look at my order please hlep
+2374,two_topics,shipping,technical,0.41074919363405876,hi my order arirved damaged and also the payment pgae shows a server error
+2307,vague,account,billing,0.4097002823160277,urgent ntohing has changed since yesterday please help
+1725,two_topics,billing,technical,0.40735634103270985,search returns no results and now my subscription renewed without notice kind regards
+1133,vague,technical,shipping,0.4056373596477192,good morning plesae check my account and get back to me asap please
+2063,vague,billing,technical,0.40324782895984373,hi please check my account and get back to me kind regards
+837,vague,technical,account,0.4021158199867434,urgent please check my account and get back to me thanks
+2264,two_topics,account,shipping,0.39912524604584665,hi please cahnge the email on my porfile even though earlier the courier left it at the wrnog address
+1244,two_topics,account,billing,0.3968864011993482,urgent my invoice amount is wrong but first please add a teammate to our wrokspace thanks
+673,two_topics,technical,shipping,0.3967885793833436,urgent an item was missing from the box even though earlier sync stopped working after the update asap please
+862,vague,technical,account,0.3956297181218325,hello team please check my account and get back to me knid regards
+664,two_topics,technical,shipping,0.3936364764862871,hello team the app crashes when i open it but first i need to change the delivery address please help
+439,vague,technical,account,0.3928027641100473,can someone look at my odrer
+1451,vague,billing,account,0.3908355195617405,good morning can someone look at my order pelase help
+2059,mislabeled,technical,account,0.39015516320411425,hi nothing has changed sicne yesterday please help
+703,two_topics,technical,shipping,0.3899034280714658,i get an error on the checkout pgae and now i was sent the wrong size this is frusrtating
+1066,two_topics,technical,account,0.3894238326647891,hey there please add a teamamte to our workspace but first search returns no results this is frustrating
+1026,vague,technical,account,0.3889144410945493,good morning please check my account and get back to me asap please
+1411,vague,billing,technical,0.38697460291676333,this keeps happennig
+885,vague,account,billing,0.3846120558990994,hello team i need help with my last request please help
+495,two_topics,technical,billing,0.38385417294209134,the site times out on login but first i cannot find the receipt in my email
+1740,vague,account,technical,0.38329135453265156,good morning this keeps happening tihs is frustrating
+506,single_topic,technical,shipping,0.3826911378738374,hello team search retruns no results this is frustrating
+1811,vague,technical,shipping,0.38167605489126705,it is still not working tihs is frustrating
+1719,vague,technical,account,0.38061125606624785,hi please cehck my account and get back to me please help
+1017,vague,technical,billing,0.3806020044978942,good morning nothing has changed since yesterday thakns
+909,two_topics,shipping,technical,0.3802131397894118,hi my order arrived damaged but first search returns no results thakns
+915,vague,technical,account,0.37795857191437854,hello team please check my account and get back to me please help
+1246,vague,billing,shipping,0.3774560275490426,it is still not working kind regards
+1277,two_topics,billing,shipping,0.37663169959534537,the payment went through but shows unpaid even though earlier the delivery is a week late kind regards
+1064,vague,technical,billing,0.3734292885337287,good morning nothing has chnaged since yesterday
+1256,two_topics,technical,shipping,0.37338112967314446,urgent search returns no results and also my oredr arrived damaged kind regards
+907,vague,billing,technical,0.37255096137472526,hlelo team i need help with my last request please help
+1631,vague,technical,shipping,0.37233027809741237,good morning it is still not working thanks
+2367,vague,technical,billing,0.36866455187093533,hey there nothing has changed since yesterday kind regards
+1547,vague,technical,shipping,0.3682345962332394,hey there it is still not working please help
+2358,vague,technical,billing,0.36802858685137085,hey tehre i need help wtih my last reqeust knid regards
+556,two_topics,billing,shipping,0.3679262386704901,good morning please change the email on my profile and also i want a refund for last month this is frustrating
+2316,vague,technical,billing,0.36697814712496096,urgent i need help with my last request this is frustrating
+765,vague,technical,billing,0.36454759957830857,good morning nothing has changed since yesterday thanks
+1250,two_topics,account,billing,0.36434172605598714,hey there please change the email on my profile and now there is an unknown cahrge on my statement this is frustrating
+1746,vague,technical,account,0.36396497033551245,hello team i need help with my last request
+659,vague,technical,billing,0.3614603381943973,hi nothing has chanegd since yesterday please help
+1198,vague,account,billing,0.3594484776322102,hi it is still not working this is frutsrating
+992,vague,technical,billing,0.35737539077010827,hello team it is still not working this is frusrtating
+651,mislabeled,technical,billing,0.3564373894314418,hello team the payment wnet through but shows unpaid kind regards
+1973,vague,account,technical,0.3546204585493883,good morning please check my account and get back to me this is frustrating
+1835,vague,billing,technical,0.3542419041342389,hello taem please check my account and get back to me kind regards
+1825,vague,technical,billing,0.35276971910928895,nothing has changed since yesterday
+1395,two_topics,technical,billing,0.34869302061610125,good morning search returns no results even though earlier my subscription renewed without notcie asap please
+2369,vague,technical,account,0.34813477217699057,hey three can someone look at my order asap please
+1305,vague,billing,shipping,0.3478063398395651,hey tehre nothing has changed snice yesterday
+1664,vague,technical,account,0.3459147510747744,i need help with my last request asap please
+2353,vague,account,technical,0.345182447118852,i need help with my last request
+1364,mislabeled,account,shipping,0.3450992278005588,urgent it is stlil not working kind regards
+1233,mislabeled,account,technical,0.3431761482801438,good morning please check my acocunt and get bcak to me thanks
+701,two_topics,account,shipping,0.34312163476169616,hello team my login details are not accepted and also the order still says processing asap please
+411,vague,billing,shipping,0.34301992664609604,good morning i need help with my last request this is frustrating
+552,two_topics,technical,billing,0.34160718289081005,hello team i was charged twice and also the page keeps loading forever thanks
+1942,vague,technical,shipping,0.34084408299756463,hello team plesae check my acconut and get back to me asap please
+876,two_topics,account,billing,0.34056546169300494,hey there the payment went through but shows unpaid and also please change the email on my profile kind regards
+1239,vague,account,billing,0.33987516398344053,hey there i need hlep with my last request thanks
+1265,vague,billing,account,0.3372721375371475,hey there plaese check my account and get back to me thanks
+437,vague,technical,account,0.3371678409413928,hello taem can someone look at my order this is frustrating
+380,two_topics,account,shipping,0.3368868334934985,hey there my package has not arrived since please add a teammate to our workspace thanks
+2282,single_topic,account,billing,0.33417146980810575,good morning i forogt my passowrd aasp please
+2026,vague,technical,account,0.33189099557353063,hey there i need help with my last request
+1712,single_topic,shipping,technical,0.33170651597405976,hello team the odrer still says processing please help
+1304,vague,billing,account,0.32558171852849005,hi please check my account and get back to me
+1558,vague,account,shipping,0.3228226601458797,good morning it is still not working
+1528,vague,technical,billing,0.3214341314543411,hey there it is still not working thanks
+1914,vague,billing,technical,0.31807370382504985,hey tehre nothing has changed since yetserday asap please
+590,two_topics,shipping,billing,0.3179716407481948,hi my account is locked and now the tracking number does not update thanks
+1280,vague,technical,shipping,0.31429057055905035,hello team please check my account and get back to me thanks
+2093,vague,billing,technical,0.3136376762530869,hey tehre can someone look at my order asap please
+418,single_topic,account,technical,0.31280713230594376,hey there my login details are not accepted this is frustrating
+1653,vague,account,technical,0.3111074406359548,urgent please check my account and get back to me this is frustrating
+1675,vague,billing,technical,0.3092999421653949,please check my account and get back to me this is frustrating
+1294,vague,billing,account,0.30841538153650055,hello team nothing has changed sicne yesterday thanks
+858,vague,shipping,billing,0.30643775942549933,hi tihs keeps hpapening asap please
+1348,vague,technical,account,0.30620744467268246,hi nothing has changed since yesterday asap please
+1917,vague,technical,shipping,0.3027655058727104,hi please check my account and get back to me this is frustrating
+367,single_topic,shipping,billing,0.3006954059585959,hey there the tracking number does not update please help
+347,single_topic,shipping,technical,0.3004881200826459,the trakcing number does not update
+1404,vague,account,billing,0.2990409958368553,hi nothing has changed since yesterday thanks
+1845,vague,account,billing,0.29398491705542384,hey there it is still not working this is frustratnig
+762,vague,technical,account,0.2862810247256002,urgent can soemone look at my order
+511,vague,account,billing,0.2732023846987448,good morning please check my account and get back to me please help

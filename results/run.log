@@ -1,0 +1,169 @@
+clean=2259 dev=1920 test=339
+dev  2025-01-01 -> 2025-10-28
+test 2025-10-28 -> 2025-12-31
+
+=== majority: out-of-fold (dev) ===
+              precision    recall  f1-score   support
+
+     account      0.000     0.000     0.000       297
+     billing      0.000     0.000     0.000       507
+    shipping      0.000     0.000     0.000       180
+   technical      0.385     1.000     0.556       616
+
+    accuracy                          0.385      1600
+   macro avg      0.096     0.250     0.139      1600
+weighted avg      0.148     0.385     0.214      1600
+
+           account  billing  shipping  technical
+account          0        0         0        297
+billing          0        0         0        507
+shipping         0        0         0        180
+technical        0        0         0        616
+
+=== logreg: out-of-fold (dev) ===
+              precision    recall  f1-score   support
+
+     account      0.717     0.785     0.749       297
+     billing      0.805     0.807     0.806       507
+    shipping      0.556     0.750     0.638       180
+   technical      0.859     0.731     0.789       616
+
+    accuracy                          0.767      1600
+   macro avg      0.734     0.768     0.746      1600
+weighted avg      0.781     0.767     0.770      1600
+
+           account  billing  shipping  technical
+account        233       23        19         22
+billing         26      409        36         36
+shipping        15       14       135         16
+technical       51       62        53        450
+
+=== cnb: out-of-fold (dev) ===
+              precision    recall  f1-score   support
+
+     account      0.750     0.758     0.754       297
+     billing      0.807     0.852     0.829       507
+    shipping      0.674     0.689     0.681       180
+   technical      0.861     0.812     0.835       616
+
+    accuracy                          0.801      1600
+   macro avg      0.773     0.778     0.775      1600
+weighted avg      0.802     0.801     0.801      1600
+
+           account  billing  shipping  technical
+account        225       30        19         23
+billing         21      432        18         36
+shipping        16       18       124         22
+technical       38       55        23        500
+
+logreg errors by ticket kind
+              sum  count   mean
+kind                           
+mislabeled     42     43  0.977
+single_topic    8    991  0.008
+two_topics    219    426  0.514
+vague         104    140  0.743
+
+cnb errors by ticket kind
+              sum  count   mean
+kind                           
+mislabeled     41     43  0.953
+single_topic   12    991  0.012
+two_topics    165    426  0.387
+vague         101    140  0.721
+
+agreement: {'both_wrong': 275, 'only_logreg_wrong': 98, 'only_cnb_wrong': 44}
+transformations: {
+  "reference: tf-idf, 1-2 grams, metadata": {
+    "macro_f1_mean": 0.7456,
+    "macro_f1_std": 0.0196
+  },
+  "raw counts instead of tf-idf": {
+    "macro_f1_mean": 0.7552,
+    "macro_f1_std": 0.0261
+  },
+  "unigrams only": {
+    "macro_f1_mean": 0.7359,
+    "macro_f1_std": 0.0269
+  },
+  "character 3-5 grams": {
+    "macro_f1_mean": 0.7421,
+    "macro_f1_std": 0.0212
+  },
+  "text only (no channel/priority)": {
+    "macro_f1_mean": 0.7564,
+    "macro_f1_std": 0.0293
+  }
+}
+
+CV summary: {
+  "majority": {
+    "macro_f1": [
+      0.1388,
+      0.0105
+    ],
+    "accuracy": [
+      0.385,
+      0.0389
+    ],
+    "roc_auc_ovr": [
+      0.5,
+      0.0
+    ]
+  },
+  "logreg": {
+    "macro_f1": [
+      0.7456,
+      0.0196
+    ],
+    "accuracy": [
+      0.7669,
+      0.0207
+    ],
+    "roc_auc_ovr": [
+      0.9428,
+      0.0165
+    ]
+  },
+  "cnb": {
+    "macro_f1": [
+      0.7735,
+      0.0328
+    ],
+    "accuracy": [
+      0.8006,
+      0.0262
+    ],
+    "roc_auc_ovr": [
+      0.9455,
+      0.0116
+    ]
+  }
+}
+chosen by rule: cnb
+
+=== TEST majority ===
+              precision    recall  f1-score   support
+
+     account      0.000     0.000     0.000        54
+     billing      0.000     0.000     0.000       111
+    shipping      0.000     0.000     0.000        58
+   technical      0.342     1.000     0.510       116
+
+    accuracy                          0.342       339
+   macro avg      0.086     0.250     0.127       339
+weighted avg      0.117     0.342     0.174       339
+
+
+=== TEST cnb ===
+              precision    recall  f1-score   support
+
+     account      0.623     0.704     0.661        54
+     billing      0.791     0.820     0.805       111
+    shipping      0.902     0.638     0.747        58
+   technical      0.795     0.836     0.815       116
+
+    accuracy                          0.776       339
+   macro avg      0.778     0.749     0.757       339
+weighted avg      0.785     0.776     0.776       339
+

@@ -1,0 +1,9 @@
+# Daily report: Day 09
+- **Topics learned:** problem types, text features, time-series cross-validation, per-class metrics, error analysis.
+- **What I can explain without notes:** _fill in yourself_
+- **Implementation completed:** data generator, majority / logistic regression / Complement NB pipelines, evaluation, error analysis, 9 tests.
+- **Tests/experiment results:** 9 passed (`results/pytest.log`). Complement NB: CV macro-F1 0.774, test 0.757 (`results/run.log`).
+- **One bug or challenge and its root cause:** fitting failed with `Input contains NaN`. pandas 3 stores missing text values as `NaN`, even when created as `None`, so `SimpleImputer(missing_values=None)` matched nothing. Removing that argument fixed it.
+- **One design decision and why:** choose the model on time-ordered folds and score test once, so the test score stays an honest estimate.
+- **Blocker and what I tried:** none.
+- **Tomorrow's plan:** _fill in yourself_
